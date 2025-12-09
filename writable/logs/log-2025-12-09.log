@@ -1,0 +1,269 @@
+CRITICAL - 2025-12-09 15:44:32 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 189.
+ 1 SYSTEMPATH/Boot.php(350): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(130): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2025-12-09 15:44:32 --> ErrorException: Uncaught Error: Class "Locale" not found in /workspaces/proj-agenda-eletronica/system/I18n/TimeTrait.php:76
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/I18n/TimeTrait.php(117): CodeIgniter\I18n\Time->__construct()
+#1 /workspaces/proj-agenda-eletronica/system/HTTP/ResponseTrait.php(398): CodeIgniter\I18n\Time::now()
+#2 /workspaces/proj-agenda-eletronica/system/HTTP/ResponseTrait.php(376): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /workspaces/proj-agenda-eletronica/system/Debug/ExceptionHandler.php(85): CodeIgniter\HTTP\Response->send()
+#4 /workspaces/proj-agenda-eletronica/system/Debug/Exceptions.php(162): CodeIgniter\Debug\ExceptionHandler->handle()
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /workspaces/proj-agenda-eletronica/system/Boot.php(350): CodeIgniter\CodeIgniter->initialize()
+#1 /workspaces/proj-agenda-eletronica/system/Boot.php(130): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#3 {main}
+[Method: GET, Route: /]
+in SYSTEMPATH/I18n/TimeTrait.php on line 76.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-09 16:13:27 --> Error: Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/Database/Database.php on line 143.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Common.php(361): CodeIgniter\Database\Config::connect()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(145): db_connect()
+ 5 SYSTEMPATH/Config/Services.php(421): CodeIgniter\Database\MigrationRunner->__construct()
+ 6 SYSTEMPATH/Config/BaseService.php(312): CodeIgniter\Config\Services::migrations()
+ 7 SYSTEMPATH/Config/BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic()
+ 8 SYSTEMPATH/Config/Services.php(416): CodeIgniter\Config\BaseService::getSharedInstance()
+ 9 SYSTEMPATH/Config/BaseService.php(321): CodeIgniter\Config\Services::migrations()
+10 SYSTEMPATH/Config/BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic()
+11 SYSTEMPATH/Common.php(995): CodeIgniter\Config\BaseService::get()
+12 SYSTEMPATH/Commands/Database/Migrate.php(70): service()
+13 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+14 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+15 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+16 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand()
+17 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2025-12-09 16:15:17 --> Error: Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/Database/Database.php on line 143.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Common.php(361): CodeIgniter\Database\Config::connect()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(145): db_connect()
+ 5 SYSTEMPATH/Config/Services.php(421): CodeIgniter\Database\MigrationRunner->__construct()
+ 6 SYSTEMPATH/Config/BaseService.php(312): CodeIgniter\Config\Services::migrations()
+ 7 SYSTEMPATH/Config/BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic()
+ 8 SYSTEMPATH/Config/Services.php(416): CodeIgniter\Config\BaseService::getSharedInstance()
+ 9 SYSTEMPATH/Config/BaseService.php(321): CodeIgniter\Config\Services::migrations()
+10 SYSTEMPATH/Config/BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic()
+11 SYSTEMPATH/Common.php(995): CodeIgniter\Config\BaseService::get()
+12 SYSTEMPATH/Commands/Database/Migrate.php(70): service()
+13 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+14 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+15 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+16 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand()
+17 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+ERROR - 2025-12-09 16:24:25 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /workspaces/proj-agenda-eletronica/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /workspaces/proj-agenda-eletronica/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#7 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#9 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#11 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#12 {main}
+ERROR - 2025-12-09 16:36:40 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+ERROR - 2025-12-09 16:37:34 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+ERROR - 2025-12-09 16:38:32 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+ERROR - 2025-12-09 16:39:27 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php:118
+Stack trace:
+#0 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(419): CodeIgniter\Database\SQLite3\Connection->connect()
+#1 /workspaces/proj-agenda-eletronica/system/Database/SQLite3/Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(614): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /workspaces/proj-agenda-eletronica/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /workspaces/proj-agenda-eletronica/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /workspaces/proj-agenda-eletronica/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /workspaces/proj-agenda-eletronica/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /workspaces/proj-agenda-eletronica/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /workspaces/proj-agenda-eletronica/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /workspaces/proj-agenda-eletronica/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /workspaces/proj-agenda-eletronica/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+CRITICAL - 2025-12-09 16:49:21 --> Error: Call to undefined function set_value()
+[Method: GET, Route: register]
+in APPPATH/Views/register.php on line 22.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 4 APPPATH/Controllers/Auth.php(14): view()
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Auth->register()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+11 SYSTEMPATH/rewrite.php(44): require_once('/workspaces/proj-agenda-eletronica/public/index.php')
+DEBUG - 2025-12-09 16:58:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:29:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:29:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:32:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:32:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:34:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:34:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:45:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:45:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:49:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 17:50:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:00:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:01:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:01:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:05:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:05:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:07:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:10:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:11:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:15:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:18:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:23:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:23:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:23:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:44:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:49:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:53:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:57:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 18:57:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:04:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:13:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:13:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:16:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:16:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:19:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:19:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:27:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:27:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:29:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:29:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:34:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:35:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:35:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:36:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:42:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:43:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:43:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-09 19:51:55 --> ErrorException: Undefined property: Config\Session::$driver
+[Method: GET, Route: login]
+in SYSTEMPATH/Config/Services.php on line 675.
+ 1 SYSTEMPATH/Config/Services.php(675): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/Config/BaseService.php(312): CodeIgniter\Config\Services::session()
+ 3 SYSTEMPATH/Config/BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic()
+ 4 SYSTEMPATH/Config/Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance()
+ 5 SYSTEMPATH/Config/BaseService.php(321): CodeIgniter\Config\Services::session()
+ 6 SYSTEMPATH/Config/BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic()
+ 7 SYSTEMPATH/Common.php(995): CodeIgniter\Config\BaseService::get()
+ 8 SYSTEMPATH/Common.php(968): service()
+ 9 APPPATH/Views/login.php(13): session()
+10 SYSTEMPATH/View/View.php(226): include('/workspaces/proj-agenda-eletronica/app/Views/login.php')
+11 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+12 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+13 APPPATH/Controllers/Auth.php(52): view()
+14 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Auth->login()
+15 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+16 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+17 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+18 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+19 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+20 SYSTEMPATH/rewrite.php(44): require_once('/workspaces/proj-agenda-eletronica/public/index.php')
+DEBUG - 2025-12-09 19:54:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:54:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:56:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:56:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:58:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:58:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-09 19:59:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
